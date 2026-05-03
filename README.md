@@ -1,6 +1,6 @@
 # power-of-ten-coding
 
-A [agents skill](https://agentskills.io/) that applies NASA JPL's **Power of Ten** safety-critical coding rules to any programming language.
+[Agents skill](https://agentskills.io/) that applies NASA JPL's **Power of Ten** safety-critical coding rules to any programming language.
 
 When this skill is active, AI agent reviews and writes code against all ten rules — flagging violations, explaining why each rule matters, and showing corrected versions.
 
